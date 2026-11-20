@@ -1,6 +1,6 @@
 ## NTP exercises
 
-For this experiment, you will need two hosts on a LAN. Reserve two nodes for this experiment using the following profile: [https://www.cloudlab.us/p/nyunetworks/education?refspec=refs/heads/one_seg_two_hosts](https://www.cloudlab.us/p/nyunetworks/education?refspec=refs/heads/one_seg_two_hosts)
+For this experiment, you will need two hosts on a LAN. Reserve two nodes for this experiment using the following profile: [https://www.cloudlab.us/p/nyunetworks/one_seg_two_hosts](https://www.cloudlab.us/p/nyunetworks/one_seg_two_hosts)
 
 
 ### Exercise: date command
@@ -145,5 +145,4 @@ Now, check the `timedatectl` output again. Take a screenshot showing both window
 
 * before synchronizing with NTP, when there is a time offset, and
 * after synchronizing with NTP.
-
 
